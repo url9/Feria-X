@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="feria.browser">
+
+    <!-- INTERNET is a normal permission: no runtime grant prompt on any API. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:label="Feria"
+        android:allowBackup="false"
+        android:largeHeap="false"
+        android:hardwareAccelerated="false">
+        <activity
+            android:name="feria.base.BrowserActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

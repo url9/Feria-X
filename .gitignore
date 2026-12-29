@@ -1,0 +1,23 @@
+# Build outputs and local intermediate files
+tools/.build/
+dist/
+*.apk
+*.dex
+*.class
+*.jar
+!tools/api4_stubs/**
+
+# Local signing material and credentials
+*.jks
+*.keystore
+*.key
+*.pem
+.env
+*token*
+local.properties
+
+# Editor / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
